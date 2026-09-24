@@ -21,3 +21,6 @@ env/
 *.pot
 media/
 staticfiles/
+
+# Editor
+.vscode/
